@@ -8,8 +8,10 @@ if (isset($_SESSION['loginUser']) && isset($_SESSION['senhaUser'])) {
     header("Location: paginas/home.php");
     exit;
 }
+// pequena alteração
 ?>
 <!-- Fim Sessão -->
+
  
 <!DOCTYPE html>
 <html lang="pt_br">
